@@ -68,7 +68,7 @@ class _HomePageState extends State<HomePage> {
   Future<void> handleBarcode(String code) async {
     final rows=await widget.db.query('products',where:'barcode=? AND deleted=0',whereArgs:[code],limit:1);
     if(rows.isNotEmpty){final item=Product.fromMap(rows.first);if(tab==0){setState(()=>selected=item);}else if(tab==2){await editProduct(item);}else{addCart(item);}return;}
-    final created=await editProduct(null, code, tab == 0 || tab == 1)
+    final created = await editProduct(null, code, tab == 0 || tab == 1);
     if(created!=null&&mounted){if(tab==0){setState(()=>selected=created);}else if(tab==1){addCart(created);}}
   }
   Future<Product?> editProduct([Product? old, String? scanned, bool addAfterSave = false]) async {
