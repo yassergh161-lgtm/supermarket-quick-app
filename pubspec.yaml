@@ -1,11 +1,9 @@
 name: supermarket_quick_app
-description: Offline quick supermarket product and temporary invoice app.
+description: Offline quick product and temporary invoice app for Hyper Market Baharan.
 publish_to: 'none'
-version: 1.0.0+1
-
+version: 2.0.0+2
 environment:
   sdk: '>=3.3.0 <4.0.0'
-
 dependencies:
   flutter:
     sdk: flutter
@@ -13,11 +11,9 @@ dependencies:
   sqflite: ^2.4.2
   path: ^1.9.1
   mobile_scanner: ^7.0.1
-
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
-
 flutter:
   uses-material-design: true
